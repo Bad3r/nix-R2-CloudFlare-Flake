@@ -56,7 +56,7 @@ importers:
         version: 5.3.0
       '@fontsource-variable/spline-sans-mono':
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.1
       astro:
         specifier: ^7.4.0
         version: 7.4.2(aws4fetch@1.0.20)(esbuild@0.28.2)(yaml@2.9.1)
@@ -648,8 +648,8 @@ packages:
   '@fontsource-variable/martian-mono@5.3.0':
     resolution: {integrity: sha512-0wVODx9ILwNnaYC4XCuSaFRYtj1Prd89MRVaSuv2ng6zLiQkS4SepaWEPefs7vqCZS8sbEOA8jb/4F5KNMnGdg==}
 
-  '@fontsource-variable/spline-sans-mono@5.3.0':
-    resolution: {integrity: sha512-dH/qBj/MCE4ObiuCwlA9X1o3AftMO9dwfFgoRVYjy6VCPYkpWAlEtK/RjeyICgsR8rW763IAQARskVgShBY5JA==}
+  '@fontsource-variable/spline-sans-mono@5.3.1':
+    resolution: {integrity: sha512-MvYfJVplqIhi70lM5+B5YX7iMrZ72l0273LDaNrx2m04wtK8sVQDH5GiF/HrjCNNtHzM1pwI4N005p5tVGu2KQ==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -2924,7 +2924,7 @@ snapshots:
 
   '@fontsource-variable/martian-mono@5.3.0': {}
 
-  '@fontsource-variable/spline-sans-mono@5.3.0': {}
+  '@fontsource-variable/spline-sans-mono@5.3.1': {}
 
   '@img/colour@1.1.0': {}
 
